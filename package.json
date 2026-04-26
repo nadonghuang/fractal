@@ -1,0 +1,32 @@
+{
+  "name": "fractal",
+  "version": "1.0.0",
+  "description": "🔬 Interactive fractal explorer in your terminal — Mandelbrot & Julia sets with True Color rendering",
+  "main": "src/index.js",
+  "bin": {
+    "fractal": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "fractal",
+    "mandelbrot",
+    "julia",
+    "terminal",
+    "cli",
+    "ascii-art",
+    "visualization",
+    "math"
+  ],
+  "author": "nadonghuang",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "src",
+    "bin"
+  ]
+}
