@@ -1,24 +1,40 @@
 <p align="center">
+  <img src="https://img.shields.io/npm/v/fractal.svg" alt="npm version"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License"/>
+  <img src="https://img.shields.io/npm/l/fractal.svg" alt="License"/>
   <img src="https://img.shields.io/badge/Zero_Deps-✅-success?style=for-the-badge" alt="Zero Deps"/>
   <img src="https://img.shields.io/badge/True_Color-🎨-blueviolet?style=for-the-badge" alt="True Color"/>
 </p>
 
-<h1 align="center">🔬 fractal</h1>
+<h1 align="center">
+  🔬 fractal
+</h1>
 
 <p align="center">
-  <strong>Interactive terminal fractal explorer — Mandelbrot & Julia sets with True Color rendering, 8 palettes, zoom & pan</strong>
+  <strong>Interactive terminal fractal explorer — Mandelbrot & Julia sets with True Color rendering</strong>
 </p>
 
 <p align="center">
   <a href="#-features">Features</a> •
   <a href="#-installation">Install</a> •
   <a href="#-usage">Usage</a> •
+  <a href="#-demo">Demo</a> •
   <a href="#-palettes">Palettes</a> •
   <a href="#-presets">Presets</a> •
   <a href="#-license">License</a>
 </p>
+
+---
+
+<details>
+<summary>🎬 <strong>Watch the Demo</strong></summary>
+
+<p align="center">
+  <img src="demo.gif" alt="fractal demo" width="600"/>
+  <br/>
+  <em>Interactive fractal rendering with 8 color palettes and 15+ presets</em>
+</p>
+</details>
 
 ---
 
@@ -151,6 +167,16 @@ Options:
 5. **Mini Mandelbrot** — Zoom 500x
 6. **Antenna** — Zoom 50x
 7. **Starfish** — Zoom 80x
+
+## 🛠️ Tech Stack
+
+| Component | Description | Technology |
+|-----------|-------------|------------|
+| **Core Engine** | Complex number arithmetic, Mandelbrot/Julia computation | Vanilla JavaScript |
+| **Rendering** | Terminal rendering with True Color + Unicode half-block | Custom terminal output |
+| **CLI** | Command-line interface with argument parsing | Node.js stdlib |
+| **Testing** | Unit tests for math, computation, rendering | Node.js assert |
+| **Color System** | 8 color palettes with HSL/RGB conversion | Custom color library |
 
 ## 📁 Project Structure
 
